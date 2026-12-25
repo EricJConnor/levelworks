@@ -166,6 +166,8 @@ unsubscribed contacts; stops at the end of the list. Preview each in a browser, 
   this track, still 1 upload (the test), 0 paid, 0 saves.
 - **Weekly read (Dec 18).** Unchanged: Windsor has no Meta account connected, no word from Eric on
   this track, still 1 upload (the test), 0 paid, 0 saves. Next read Dec 25.
+- **Weekly read (Dec 25).** Unchanged for a fourteenth week: Windsor has no Meta account connected
+  (only facebook_organic and instagram remain), stats still 1 upload, 0 paid, 0 saves. Next read Jan 1.
 - **Rules:** nothing touched before day five unless rejected or zero delivery. Judge by cost per
   upload (under $5 working) and uploads → purchases. Short pauses cost nothing; a pause of a week
   or edits to budget/targeting reset Meta's learning. Do not daypart (not available on daily
